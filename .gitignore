@@ -1,0 +1,21 @@
+# Local vault data — never commit
+vaultx.db
+vaultx.db-wal
+vaultx.db-shm
+
+# Secrets and local environments
+.env
+.venv/
+venv/
+
+# Python / IDE / build artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+build/
+dist/
+*.spec
+
+vaultx_preferences.json
